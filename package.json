@@ -3,7 +3,8 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://csrk-ma.github.io/Fruzy/",
+  "homepage": "https://CSRK-MA.github.io/Fruzy",
+
   "scripts": {
     "dev": "vite",
     "build": "vite build",
