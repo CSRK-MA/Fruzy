@@ -25,7 +25,7 @@ const Hero = () => {
     <div
       className="relative min-h-screen overflow-hidden"
       style={{
-        backgroundImage:  `url(${process.env.PUBLIC_URL}/img/1.png)`,
+        backgroundImage: `url(${process.env.PUBLIC_URL}/img/1.png)`,
         backgroundSize: "cover",
         backgroundPosition: "center",
       }}
